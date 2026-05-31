@@ -63,6 +63,5 @@ Group project by:
 
 - Nielsen Combe-Bracciale
 - Mathys Aberkane
-- and contributor *Nexlein*
 
 Originally developed in a private team repository; this is a public snapshot for portfolio purposes.
