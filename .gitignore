@@ -1,0 +1,6 @@
+.venv
+ToIgnore/
+Supervised/Dataset/
+*__pycache__/
+*.pkl
+*.pdf
