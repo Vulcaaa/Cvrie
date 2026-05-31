@@ -1,10 +1,10 @@
 # Cvrie
 
-A two-part **machine learning** project in **Python**, covering both **supervised** and **unsupervised** learning: classifying X-ray images by body part, and running NLP on a student dataset.
+A two-part **machine learning** project in **Python** that applies AI to a real **medical-imaging** problem: automatically **classifying X-ray scans by body part** (chest, foot, hand, head). It pairs a **supervised** medical image classifier with an **unsupervised** NLP study, spanning both ends of the ML spectrum.
 
 ## Features
 
-- **Supervised — X-ray classification** — sort X-ray images by body part (chest, foot, hand, head). Image loading and normalization, dataset building (`Supervised/Source/`), and scikit-learn models (Random Forest, MLP, SVC pipeline) with a `StandardScaler`; models serialized via `joblib` (`Supervised/Notebooks/supervised.ipynb`)
+- **Supervised — medical X-ray classification** — a healthcare use case: sort radiography images by body part (chest, foot, hand, head). Image loading and normalization, dataset building (`Supervised/Source/`), and scikit-learn models (Random Forest, MLP, SVC pipeline) with a `StandardScaler`; models serialized via `joblib` (`Supervised/Notebooks/supervised.ipynb`)
 - **Unsupervised — NLP** — tokenization and text cleaning with `nltk`, plus clustering on a student dataset (`Unsupervised/`)
 - **Structured layout** — `Supervised/`, `Unsupervised/` and `EnderChest/Bootstrap/` (warm-up notebooks), each part with its own dependencies
 
